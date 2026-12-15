@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | To-Do App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header>
+            <div class="logo">✓ TaskFlow</div>
+            <p>Organize your day. Get things done.</p>
+        </header>
+
+        <section class="stats">
+            <div class="stat-card">
+                <h2 id="total-count">0</h2>
+                <p>Total Tasks</p>
+            </div>
+
+            <div class="stat-card">
+                <h2 id="pending-count">0</h2>
+                <p>Pending</p>
+            </div>
+
+            <div class="stat-card">
+                <h2 id="completed-count">0</h2>
+                <p>Completed</p>
+            </div>
+        </section>
+
+        <form id="task-form">
+            <input
+                type="text"
+                id="task-input"
+                placeholder="Enter a new task..."
+                aria-label="New task"
+                autocomplete="off"
+                required
+            >
+            <button type="submit" class="add-btn">
+                + Add Task
+            </button>
+        </form>
+
+        <section class="filters">
+            <button class="filter-btn active" data-filter="all">
+                All Tasks
+            </button>
+
+            <button class="filter-btn" data-filter="pending">
+                Pending
+            </button>
+
+            <button class="filter-btn" data-filter="completed">
+                Completed
+            </button>
+        </section>
+
+        <section class="tasks">
+            <ul id="task-list"></ul>
+
+            <div id="empty-state" class="empty-state">
+                <span>📋</span>
+                <h3>No tasks found</h3>
+                <p>Add a task and start being productive!</p>
+            </div>
+        </section>
+
+        <section class="progress-section">
+            <div class="progress-info">
+                <p id="progress-text">0 of 0 tasks completed</p>
+                <span id="progress-percent">0%</span>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progress-fill"></div>
+            </div>
+        </section>
+
+        <footer>
+            <p>TaskFlow — Make every day productive.</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
